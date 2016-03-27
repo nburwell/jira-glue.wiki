@@ -4,7 +4,7 @@ If you want to have a single process running that stores the credentials and doe
 
 1. Copy sample plist file into LaunchAgents directory
 
- * Be sure to edit the path to rbenv and the script
+ * Be sure to edit the file contents to the correct path to rbenv and the script
 
   ```
   cp sample-local.jira-glue.plist ~/Library/LaunchAgents/local.jira-glue.plist
