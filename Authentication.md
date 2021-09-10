@@ -26,7 +26,7 @@ The password is not supported within the config file, but can be provided in the
  * *If you typically log in via Google or Okta to JIRA*, you should definitely consider using API access token or an Oauth provider, otherwise you will need to create a password for your username in JIRA (Go to Profile within JIRA and set / change your password). Setting a password may not be possible if your company syncs users via Okta or another identify service.
 
 
-**If using Keychain for password:**
+#### If using Keychain for password:
 
 Create an entry in the **Keychain Access** app
 
